@@ -6,7 +6,7 @@ A full-stack system for defining geofences, tracking vehicles, and sending real-
 
 | | |
 | --- | --- |
-| Frontend (deployed) | geofenching-frontend-chi.vercel.app |
+| Frontend (deployed) | https://geofenching-frontend-chi.vercel.app |
 | Backend API (deployed) | https://geofenching-fullstack.onrender.com |
 
 | Video walkthrough ||
